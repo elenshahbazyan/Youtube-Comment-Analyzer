@@ -1,0 +1,12 @@
+{
+    "sample_size": 10000,
+    "vocabulary_size": 12248,
+    "avg_char_reduction": 42.548839904746416,
+    "avg_word_reduction": 46.55412178959898,
+    "avg_original_length": 74.5733,
+    "avg_processed_length": 43.0163,
+    "avg_original_words": 13.5751,
+    "avg_processed_words": 7.0576,
+    "preprocessing_time_seconds": 3.417181968688965,
+
+}
